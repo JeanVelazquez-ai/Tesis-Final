@@ -123,4 +123,4 @@ La conexión con la base de datos MySQL, el registro de usuarios y la autenticac
 - Módulo de reportes ciudadanos.
 - Carga de fotografías.
 - Mapa interactivo para visualizar incidentes.
-- Panel administrativo para el líder barrial.
+- Panel administrativo para el líder barrial
