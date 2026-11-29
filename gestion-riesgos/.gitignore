@@ -1,0 +1,15 @@
+
+# Archivos de configuración local y credenciales
+.env
+.env.*
+!.env.example
+config.local.php
+
+# Archivos temporales y registros
+*.log
+.DS_Store
+Thumbs.db
+
+# Archivos de respaldo
+*.bak
+*.old
