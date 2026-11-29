@@ -109,3 +109,18 @@ gestion-riesgos/
 ## 9. Estado de la instalación
 
 La instalación de la versión inicial se considera completada cuando la página principal y la interfaz de inicio de sesión se visualizan correctamente desde el navegador.
+
+## Estado actual del proyecto
+
+Actualmente, el proyecto cuenta con una página principal y una interfaz de inicio de sesión desarrolladas en PHP y CSS. Estas interfaces corresponden a la primera etapa del prototipo.
+
+La conexión con la base de datos MySQL, el registro de usuarios y la autenticación todavía están pendientes de implementación.
+
+## Próximas implementaciones
+
+- Diseño y creación de la base de datos MySQL.
+- Registro y autenticación de usuarios.
+- Módulo de reportes ciudadanos.
+- Carga de fotografías.
+- Mapa interactivo para visualizar incidentes.
+- Panel administrativo para el líder barrial.
